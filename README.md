@@ -16,19 +16,19 @@
 
 ────────
 
-✦ About Me
+ About Me
 
 Hey! I’m D. Divya Sahithi, a Computer Science Engineering student at SRM University (2024–2028), passionate about building efficient and scalable software solutions.
 
-• 💻 Interested in software development and full-stack web applications.
-• 🐍 Skilled in Python, C, C++ and JavaScript.
-• 🗄️ Interested in database management and structured data operations.
-• 💼 Marketing Intern at Trend Core Media.
-• 🌱 Continuously learning and improving my problem-solving skills.
+•  Interested in software development and full-stack web applications.
+•  Skilled in Python, C, C++ and JavaScript.
+•  Interested in database management and structured data operations.
+•  Marketing Intern at Trend Core Media.
+•  Continuously learning and improving my problem-solving skills.
 
 ────────
 
-⚡ Technical Skills
+ Technical Skills
 
 <h3 align="center">Programming Languages</h3>
 <p align="center">
@@ -53,23 +53,23 @@ Hey! I’m D. Divya Sahithi, a Computer Science Engineering student at SRM Unive
 
 ────────
 
-🚀 Featured Projects
+ Featured Projects
 
-🤝 Volunteer Recruitment Portal
+ Volunteer Recruitment Portal
 
 A full-stack web application connecting organizations with volunteers. Supports user registration, opportunity listings and volunteer applications.
 
-📅 Smart Classroom and Timetable Scheduler
+Smart Classroom and Timetable Scheduler
 
 A Python-based application for automating classroom and timetable management. Organizes subjects, faculty and rooms while preventing scheduling conflicts.
 
-🚗 Parking Management System
+Parking Management System
 
 A system for managing vehicle entry, parking slot allocation and record maintenance, with structured database operations for accurate data storage and retrieval.
 
 ────────
 
-💼 Experience
+ Experience
 
 Marketing Intern — Trend Core Media
 
@@ -79,7 +79,7 @@ Marketing Intern — Trend Core Media
 
 ────────
 
-🎓 Education
+ Education
 
 |Qualification                        |Institution          |Year     |Academic Score|
 |:------------------------------------|:--------------------|:--------|:-------------|
@@ -89,7 +89,7 @@ Marketing Intern — Trend Core Media
 
 ────────
 
-🤝 Let’s Connect
+Let’s Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sahithi-desu-96a2a033b/">LinkedIn</a> ·
