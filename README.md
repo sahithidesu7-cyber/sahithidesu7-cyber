@@ -14,19 +14,19 @@
   <a href="mailto:sahithidesu7@gmail.com"><img alt="Contact by email" src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-────────
 
  About Me
 
-Hey! I’m D. Divya Sahithi, a Computer Science Engineering student at SRM University (2024–2028), passionate about building efficient and scalable software solutions.
 
-•  Interested in software development and full-stack web applications.
-•  Skilled in Python, C, C++ and JavaScript.
-•  Interested in database management and structured data operations.
-•  Marketing Intern at Trend Core Media.
-•  Continuously learning and improving my problem-solving skills.
+Hey! I'm **D. Divya Sahithi**, a Computer Science Engineering student at SRM University (2024–2028), passionate about building efficient and scalable software solutions.
 
-────────
+-  Interested in software development and full-stack web applications.
+-  Skilled in Python, C, C++ and JavaScript.
+-  Interested in database management and structured data operations.
+-  Marketing Intern at Trend Core Media.
+-  Continuously learning and improving my problem-solving skills.
+
+
 
  Technical Skills
 
@@ -51,7 +51,6 @@ Hey! I’m D. Divya Sahithi, a Computer Science Engineering student at SRM Unive
   <img alt="DBMS" src="https://img.shields.io/badge/DBMS-0F766E?style=for-the-badge" />
 </p>
 
-────────
 
  Featured Projects
 
@@ -67,7 +66,7 @@ Parking Management System
 
 A system for managing vehicle entry, parking slot allocation and record maintenance, with structured database operations for accurate data storage and retrieval.
 
-────────
+
 
  Experience
 
@@ -77,7 +76,7 @@ Marketing Intern — Trend Core Media
 • Assisting with content creation, audience engagement analysis and brand visibility initiatives.
 • Developing communication and teamwork skills in a professional environment.
 
-────────
+
 
  Education
 
@@ -87,7 +86,6 @@ Marketing Intern — Trend Core Media
 |Intermediate                         |Sri Chaitanya College|2022–2024|90%           |
 |10th Class                           |Bhashyam School      |2021–2022|95%           |
 
-────────
 
 Let’s Connect
 
