@@ -14,7 +14,7 @@
   <a href="mailto:sahithidesu7@gmail.com"><img alt="Contact by email" src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-
+________________________________________________
  About Me
 
 
@@ -27,7 +27,7 @@ Hey! I'm **D. Divya Sahithi**, a Computer Science Engineering student at SRM Uni
 -  Continuously learning and improving my problem-solving skills.
 
 
-
+____________________________________________________________________________________________
  Technical Skills
 
 <h3 align="center">Programming Languages</h3>
@@ -51,7 +51,7 @@ Hey! I'm **D. Divya Sahithi**, a Computer Science Engineering student at SRM Uni
   <img alt="DBMS" src="https://img.shields.io/badge/DBMS-0F766E?style=for-the-badge" />
 </p>
 
-
+____________________________________________________________________________________________________
  Featured Projects
 
  Volunteer Recruitment Portal
@@ -67,7 +67,7 @@ Parking Management System
 A system for managing vehicle entry, parking slot allocation and record maintenance, with structured database operations for accurate data storage and retrieval.
 
 
-
+_______________________________________________________________________________________________
  Experience
 
 Marketing Intern — Trend Core Media
@@ -77,7 +77,7 @@ Marketing Intern — Trend Core Media
 • Developing communication and teamwork skills in a professional environment.
 
 
-
+_______________________________________________________________________________________________
  Education
 
 |Qualification                        |Institution          |Year     |Academic Score|
